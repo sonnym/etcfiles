@@ -4,3 +4,5 @@ autorefresh=1
 baseurl=https://download.nvidia.com/opensuse/tumbleweed
 type=rpm-md
 keeppackages=0
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/nvidia.asc

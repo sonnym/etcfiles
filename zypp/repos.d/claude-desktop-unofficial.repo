@@ -5,4 +5,4 @@ autorefresh=0
 baseurl=https://pkg.claude-desktop-debian.dev/rpm/$basearch
 gpgcheck=1
 repo_gpgcheck=1
-gpgkey=https://pkg.claude-desktop-debian.dev/KEY.gpg
+gpgkey=file:///etc/pki/rpm-gpg/claude-desktop-unofficial.gpg
